@@ -15,3 +15,15 @@ The native screen in src/ui consumes tasks rules from src/domain. The state hook
 ## Verification
 
 Run `node --test tests/*.mjs` on Node 24 and `npm run check`.
+
+<!-- fluxo -->
+## Fluxo da aplicação
+
+Adicione a tarefa de revisar o projeto. Toque no texto para alternar a conclusão e conferir o contador.
+
+_Capturas da interface com React Native Web. Recursos nativos do dispositivo não foram exercitados._
+
+| Nova tarefa | Tarefa concluída |
+| --- | --- |
+| <img src="docs/fluxo/1.png" width="310" alt="Nova tarefa"> | <img src="docs/fluxo/2.png" width="310" alt="Tarefa concluída"> |
+<!-- /fluxo -->
