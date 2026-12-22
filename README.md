@@ -19,11 +19,11 @@ Run `node --test tests/*.mjs` on Node 24 and `npm run check`.
 <!-- fluxo -->
 ## Fluxo da aplicação
 
-Adicione a tarefa de revisar o projeto. Toque no texto para alternar a conclusão e conferir o contador.
+Adicione uma tarefa e toque no texto para concluí-la. Confira a marca de conclusão e o contador acima da lista.
 
-_Capturas da interface com React Native Web. Recursos nativos do dispositivo não foram exercitados._
+_Interface executada localmente com React Native Web. A captura não inclui recursos nativos, como notificações e alertas do sistema._
 
-| Nova tarefa | Tarefa concluída |
-| --- | --- |
-| <img src="docs/fluxo/1.png" width="310" alt="Nova tarefa"> | <img src="docs/fluxo/2.png" width="310" alt="Tarefa concluída"> |
+| Lista vazia | Tarefa pendente | Tarefa concluída |
+| --- | --- | --- |
+| <img src="docs/fluxo/1.png" width="310" alt="Lista vazia"> | <img src="docs/fluxo/2.png" width="310" alt="Tarefa pendente"> | <img src="docs/fluxo/3.png" width="310" alt="Tarefa concluída"> |
 <!-- /fluxo -->
